@@ -1,0 +1,11 @@
+Student_ID,Name,Department,Assignment_Score,Exam_Score
+101,Arun,CS,85,88
+102,Priya,IT,72,75
+103,Karthik,AI,90,92
+104,Divya,CS,45,48
+105,Rahul,IT,,65
+106,Sneha,AI,78,
+107,Vikram,,60,58
+108,Ananya,CS,85,88
+109,Rohan,IT,95,91
+110,Meera,AI,40,42
